@@ -1,0 +1,6 @@
+com\wazalendo\registration\Main.class
+com\wazalendo\registration\Member.class
+com\wazalendo\registration\MemberDAO.class
+com\wazalendo\registration\DatabaseConnection.class
+com\wazalendo\registration\ValidationUtils.class
+com\wazalendo\registration\MemberRegistrationFrame.class
